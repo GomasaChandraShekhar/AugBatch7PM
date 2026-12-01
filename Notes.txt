@@ -1035,11 +1035,11 @@ git pull :: get code from github repository into local
 
 
 git remote add main <url> :: to create communication between remote repo and local repo.
-Example :: git remote add main https://github.com/GomasaChandraShekhar/AugBatch7PM :: 
+Example :: git remote add A1 https://github.com/GomasaChandraShekhar/AugBatch7PM
 
 
-git branch --set-upstream-to=<remote branch> <local branch> :: to create communication between local branch and remote repo branch.
-Example :: git branch --set-upstream-to=main master
+git push --set-upstream origin A1 :: To push code from local A1 to remote A1 branch
+
 
 git checkout -b <branchName> :: to create and switch to new branch 
 
