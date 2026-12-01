@@ -1021,6 +1021,35 @@ HTTP Status Codes ::
 
 01 Dec 2026
 
+GitHub :: cloud repository - 
+
+a1, a2, a3
+
+Git :: 
+
+git init :: to init local git repository
+
+git clone :: To copy github repository into our local repository first time
+
+git pull :: get code from github repository into local
+
+
+git remote add main <url> :: to create communication between remote repo and local repo.
+Example :: git remote add main https://github.com/GomasaChandraShekhar/AugBatch7PM :: 
+
+
+git branch --set-upstream-to=<remote branch> <local branch> :: to create communication between local branch and remote repo branch.
+Example :: git branch --set-upstream-to=main master
+
+git checkout -b <branchName> :: to create and switch to new branch 
+
+git status :: get modified files
+
+git add <fileName> :: to add file to remote repo.
+
+git commit -m "message" :: 
+
+git push :: to push code to remote repo.
 
 
 
