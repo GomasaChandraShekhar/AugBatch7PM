@@ -29,17 +29,17 @@ for (const { prodName, country } of prodData) {
             await poManager.loginPage.signOut();
         });
 
-        test('Print person details', async () => {
-            // console.log(fakerEN_IN.person.firstName());
-            // console.log(fakerEN_IN.person.lastName());
-            // console.log(fakerEN_IN.person.fullName());
-            // console.log(fakerEN_IN.internet.email());
-            // console.log(fakerEN_IN.location.country());
-            console.log(random.string(15));
+        // test('Print person details', async () => {
+        //     // console.log(fakerEN_IN.person.firstName());
+        //     // console.log(fakerEN_IN.person.lastName());
+        //     // console.log(fakerEN_IN.person.fullName());
+        //     // console.log(fakerEN_IN.internet.email());
+        //     // console.log(fakerEN_IN.location.country());
+        //     console.log(random.string(15));
 
-        });
+        // });
 
-        test.skip(`Verigy place Order for the ${prodName} through orders page`, { tag: '@Regression' }, async () => {
+        test(`Verigy place Order for the ${prodName} through orders page`, { tag: '@Regression' }, async () => {
             console.log('Test case 01');
             await poManager.placeOrderPage.addProdToCart(prodName);
             await poManager.placeOrderPage.navigateToCart();
@@ -51,7 +51,7 @@ for (const { prodName, country } of prodData) {
             await poManager.placeOrderPage.clickViewOrdersButton();
         });
 
-        test.skip(`Verigy place Order for the ${prodName} through orders history link`, { tag: '@Smoke' }, async () => {
+        test(`Verigy place Order for the ${prodName} through orders history link`, { tag: '@Smoke' }, async () => {
             console.log('Test case 02');
             await poManager.placeOrderPage.addProdToCart(prodName);
             await poManager.placeOrderPage.navigateToCart();

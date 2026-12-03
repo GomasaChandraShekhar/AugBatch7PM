@@ -29,7 +29,7 @@ const putPayload = {
 };
 
 const expHeaders = {
-    "x-api-key":"b02d68ca-2fa2-49c6-9ae4-94d07e25d37a",
+    "x-api-key": "b02d68ca-2fa2-49c6-9ae4-94d07e25d37a",
     "Content-Type": "application/json"
 }
 
@@ -48,7 +48,7 @@ test.skip('Get All Collection', async ({ request }) => {
     response = await getResponse.json();
 
     console.log(response);
-    
+
 
     console.log("=============================");
 
@@ -68,7 +68,7 @@ test.skip('List all objects in a collection', async ({ request }) => {
     id = response[0].id;
 
     console.log(id);
-    
+
     console.log("=============================");
 
 });
@@ -89,7 +89,7 @@ test.skip('Single object from a collection', async ({ request }) => {
     console.log(response.data.price);
     console.log(response.data[cpuModel]);
     console.log(response.data[hardDisk]);
-    
+
     console.log("=============================");
 
 });
@@ -112,7 +112,7 @@ test('Create Single object in a collection', async ({ request }) => {
     console.log(response.data.price);
     console.log(response.data[cpuModel]);
     console.log(response.data[hardDisk]);
-    
+
     console.log("=============================");
 
 });
@@ -250,8 +250,5 @@ test.skip('Get Deleted object', async ({ request }) => {
     expect(response.error).toBe(`Object with id=${id} was not found.`);
 
 });
-
-
-
 
 
