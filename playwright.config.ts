@@ -37,7 +37,7 @@ export default defineConfig({
     // ['line'],
     // ['list'],
     // ['blob'],
-    // ['allure-playwright']
+    ['allure-playwright']
   ],
 
   use: {
